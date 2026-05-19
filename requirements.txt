@@ -1,9 +1,9 @@
 confluent-kafka==2.3.0
-faker==22.0.0
-psycopg2-binary==2.9.9
+faker==14.2.1
+psycopg2-binary==2.9.8
 sqlalchemy==2.0.25
-prefect==2.14.21
+prefect==2.20.25
 google-cloud-bigquery==3.17.1
 google-cloud-bigquery-storage==2.24.0
-python-dotenv==1.0.0
+python-dotenv==1.0.1
 pandas==2.2.0
