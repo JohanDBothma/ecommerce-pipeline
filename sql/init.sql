@@ -23,6 +23,12 @@ CREATE TABLE IF NOT EXISTS orders (
     created_at TIMESTAMP DEFAULT NOW()
 );
 
+CREATE TABLE IF NOT EXISTS bq_watermark (
+    id SERIAL PRIMARY KEY,
+    last_order_id TEXT,
+    loaded_at TIMESTAMP DEFAULT NOW()
+);
+
 -- Seed products
 INSERT INTO products (product_id, product_name, category, price) VALUES
     ('P001', 'Laptop',       'Electronics', 12999.00),
